@@ -1,0 +1,9 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+
+
+# raw data files
+deportation-wrangling/deportation-data-raw/arrest.parquet
+deportation-wrangling/deportation-data-raw/detention.parquet
